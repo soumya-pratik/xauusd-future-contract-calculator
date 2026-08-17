@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --panel: 18 18 16;
+  --panel-muted: 28 27 23;
+  --ink: 244 240 230;
+  --ink-muted: 168 160 142;
+  --line: 58 54 44;
+  --gold: 212 175 55;
+  --gold-dim: 138 112 28;
+}
+
+html.light {
+  --panel: 250 247 240;
+  --panel-muted: 238 232 218;
+  --ink: 22 20 16;
+  --ink-muted: 92 84 68;
+  --line: 210 200 176;
+  --gold: 158 122 18;
+  --gold-dim: 196 160 64;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-panel text-ink font-sans antialiased;
+}
+
+*:focus-visible {
+  outline: 2px solid rgb(var(--gold));
+  outline-offset: 2px;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
